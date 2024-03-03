@@ -1,6 +1,7 @@
-# import 구문
- 
+> import 구문
+>
 모든 html 코드는 시맨틱하게 작성합니다.
+
 > import 구문
 > 
 - 최상단에서 ‘next’, ‘react’, 라이브러리(lib), 컴포넌트(components), 스토어(stores), hooks, 변수(constants), css(styles) 등 묶음으로 나누어 선언한다.
