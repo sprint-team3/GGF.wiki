@@ -1,0 +1,57 @@
+> import 구문
+> 
+- 최상단에서 ‘next’, ‘react’, 라이브러리(lib), 컴포넌트(components), 스토어(stores), hooks, 변수(constants), css(styles) 등 묶음으로 나누어 선언한다.
+- 같은 폴더 내에 있는 scss 파일을 제외하고는, 절대경로를 사용한다.
+
+> 함수명, 변수명
+> 
+- 불리언 함수는 `is-`로 시작한다.
+- 사용자 정의 함수는 `handle-`로 시작한다.
+- props로 받은 함수는 `on-`으로 시작한다.
+- 익명 함수의 사용을 최소화한다.
+- 상수는 영문 대문자 스네이크 케이스를 사용한다.
+- 명확하고 이해하기 쉬운 변수명으로 작성한다.
+
+> svg png 경로
+> 
+- public에서 가져오는 이미지 파일 경로와 alt는 **constants** 폴더에서 관리한다.
+- 변수명은 축약하지 않고, 전체단어를 포함해서 작성한다.
+    
+    👉 pw ❌ / password ⭕️
+    
+    👉 error-msg ❌ / error-message ⭕️
+    
+- 훅, 함수, 변수를 명확하게 구분할 수 있는 이름으로 작성한다.
+    
+    👉 훅: `useAxios`, `useForm`
+    
+    👉 유틸 함수: `getDateDiff`, `getFormatDate`
+    
+    👉 변수: `folderData`, `filteredCardList` 
+    
+    핸들러 (e) , 에러 (e)
+    
+- 매직넘버 사용을 최소화한다. (constants 폴더 안에 변수로 지정해서 사용 / z-index 등)
+- console.log(), 의미없는 주석은 삭제한다.
+- 한 줄 조건문일 경우에는 {} 중괄호를 생략하여 작성한다.
+    
+    👉 if (조건) {처리}
+
+> SCSS
+> 
+- @include로 변수 쓸 때 싱글쿼트를 사용하지 않는다.
+- SCSS 파일은 대문자로 시작한다.
+- 아래 명령어 git에서 실행하면 파일 이름 대문자/소문자 변경도 stage에 반영된다.
+
+```jsx
+git config core.ignorecase false
+```
+
+- classname은 classnames 라이브러리 문법으로 작성한다.
+- rem 단위로 작성한다.
+
+> SCSS property 순서
+> 
+1. @extend
+2. @include
+3. 이외에는 `stylelint-config-clean-order`의 정렬 순서를 따른다.
