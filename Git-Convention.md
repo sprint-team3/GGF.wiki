@@ -1,0 +1,35 @@
+> 브랜치 규칙
+>
+
+- 기능 단위로 브랜치를 분기한다.
+- 브랜치명을 통일한다 → `feature/login/이름`
+    
+    ```jsx
+    $ git checkout -b feature/login/heesoo dev
+    ```
+    
+- merge된 브랜치는 삭제한다. 
+    
+    ```jsx
+    $ git merge --no-ff feature/login/heesoo
+    $ git branch -d feat/login/heesoo
+    ```
+
+> git 규칙
+>
+
+- dev에 PR 머지시 머지한다고 반드시 팀 채널에 채팅을 남긴다.
+- git push 전에는 git pull --rebase를 반드시 실행한다.
+- conflict가 났을 경우 즉시 팀 채널 채팅을 남겨 상황을 공유한다.
+- `git add .` 명령어는 가급적이면 사용하지 않는다.
+
+> git commit 전 확인할 사항
+- 디렉토리명과 파일명 대소문자가 잘 맞는지
+- console.log()와 의미없는 주석을 지웠는지
+- mixin을 올바르게 사용했는지
+- px 대신 rem을 사용하였는지
+- 컴포넌트 import시 절대 경로를 사용했는지, 내부 파일은 상대경로를 사용했는지
+- 미리 git pull --rebase를 했는지
+- 상수 객체의 변수는 대문자로 선언했는지
+- 커밋의 단위가 적절한지
+- vscode 내장 터미널에서 `git commit -m` 명령어로 커밋을 남기고 있는지
