@@ -1,4 +1,4 @@
-# GGF
+# 🎮 What is GGF?
 
 ### Good Game Friends
 
@@ -10,10 +10,9 @@
   - 클랜원 모집
   - 게임 공략
 
-# 팀원 소개
+# 🧑‍💻 Team
 
 |김성연|김희수|지현기|허우림
 |:---:|:---:|:---:|:---:|
 |[CheeseB](https://github.com/CheeseB)|[designsoo](https://github.com/designsoo)|[ccwnc](https://github.com/ccwnc)|[grapefruit13](https://github.com/grapefruit13)|
 |![image](https://github.com/sprint-team3/GGF/assets/43297823/4b5852ce-9796-4c50-b4ab-eccb2ce0758d)|![image](https://github.com/sprint-team3/GGF/assets/43297823/b3b3e250-892d-403d-89a6-7d50d40bc900)|![image](https://github.com/sprint-team3/GGF/assets/43297823/8cc1d94c-25d3-4ec1-a662-dc60bf8a4b91)|![image](https://github.com/sprint-team3/GGF/assets/43297823/5da35266-08e8-48d2-b0f1-09c8cacb0875)|
-|개발자맛 치즈볼입니다 :)|한줄소개|한줄소개|한줄소개|
