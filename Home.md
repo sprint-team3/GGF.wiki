@@ -16,4 +16,4 @@
 |:---:|:---:|:---:|:---:|
 |[CheeseB](https://github.com/CheeseB)|[designsoo](https://github.com/designsoo)|[ccwnc](https://github.com/ccwnc)|[grapefruit13](https://github.com/grapefruit13)|
 |![image](https://github.com/sprint-team3/GGF/assets/43297823/50b6210a-d756-403a-96fe-5ec0eb0832c9)|![image](https://github.com/sprint-team3/GGF/assets/43297823/b3b3e250-892d-403d-89a6-7d50d40bc900)|![image](https://github.com/sprint-team3/GGF/assets/43297823/93721720-51f0-4913-a0e9-aaf60c602a2e)|![image](https://github.com/sprint-team3/GGF/assets/43297823/5da35266-08e8-48d2-b0f1-09c8cacb0875)|
-|개발자맛 치즈볼|1px의 중요성을 아는 개발자|루피맛 개발자|...|
+|개발자맛 치즈볼|1px의 중요성을 아는 개발자|루피맛 개발자|허스키맛 개발자|
