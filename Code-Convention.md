@@ -33,7 +33,7 @@
     
     👉 변수: `folderData`, `filteredCardList` 
     
-    핸들러 (e) , 에러 (e)
+    핸들러 (event) , 에러 (error)
     
 - 매직넘버 사용을 최소화한다. (constants 폴더 안에 변수로 지정해서 사용 / z-index 등)
 - console.log(), 의미없는 주석은 삭제한다.
