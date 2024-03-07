@@ -52,7 +52,7 @@ git config core.ignorecase false
 ```
 
 - classname은 classnames 라이브러리 문법으로 작성한다.
-- rem 단위로 작성한다.
+- rem 단위로 작성한다. (transition, blur, break point 제외)
 
 > SCSS property 순서
 > 
