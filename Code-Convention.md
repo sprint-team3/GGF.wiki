@@ -2,6 +2,26 @@
 >
 모든 html 태그는 시맨틱하게 작성한다.
 
+> url 규칙
+> 
+
+단어 띄어쓰기는 하이픈으로 대체한다.
+
+👉 `/leagueoflegends` ❌ / `/league-of-legends` ⭕️
+
+
+> <Image> vs <img>
+> 
+
+svg는 <img>를 사용하고, png는 <Image>를 사용한다.
+
+> 밀리세컨드 시간 값 쓸 때의 순서
+> 
+
+밀리세컨드 * 초 * 분 순으로 적는다.
+
+ 👉 25분을 밀리세컨드로 나타낸다면, `25 * 60 * 1000` ❌ / `1000 * 60 * 25`⭕️
+
 > import 구문
 > 
 - 최상단에서 ‘next’, ‘react’, 라이브러리(lib), 컴포넌트(components), 스토어(stores), hooks, 변수(constants), css(styles) 등 묶음으로 나누어 선언한다.
