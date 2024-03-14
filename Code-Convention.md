@@ -64,7 +64,9 @@ svg는 <img>를 사용하고, png는 <Image>를 사용한다.
 - 함수의 경우에는 함수 본문에 리턴문밖에 없을때만 중괄호를 생략한다.
 
     👉 const hasCount = (item) => item.count !== undefined; ⭕️
+
     👉 const logCount = (item) => { console.log(item); } ⭕️
+
     👉 const logCount = (item) => console.log(item); ❌
 
 > SCSS
