@@ -57,9 +57,15 @@ svg는 <img>를 사용하고, png는 <Image>를 사용한다.
     
 - 매직넘버 사용을 최소화한다. (constants 폴더 안에 변수로 지정해서 사용 / z-index 등)
 - console.log(), 의미없는 주석은 삭제한다.
-- 한 줄 조건문일 경우에는 {} 중괄호를 생략하여 작성한다.
+- 한 줄 조건문일 경우에도 {} 중괄호 안에 작성한다.
     
     👉 if (조건) {처리}
+
+- 함수의 경우에는 함수 본문에 리턴문밖에 없을때만 중괄호를 생략한다.
+
+    👉 const hasCount = (item) => item.count !== undefined; ⭕️
+    👉 const logCount = (item) => { console.log(item); } ⭕️
+    👉 const logCount = (item) => console.log(item); ❌
 
 > SCSS
 > 
