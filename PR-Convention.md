@@ -44,8 +44,6 @@ ex) - [UI 구현] 간결하게 작성
 ```
 -
 
-```
-
 ## 스크린샷
 
 <!-- Responsive viewer 사용하여 PC, Tablet, Mobile 사이즈를 한 장으로 캡쳐해주세요 -->
