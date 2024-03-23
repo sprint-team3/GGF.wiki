@@ -61,13 +61,17 @@ svg는 <img>를 사용하고, png는 <Image>를 사용한다.
     
     👉 if (조건) {처리}
 
-- 함수의 경우에는 함수 본문에 리턴문밖에 없을때만 중괄호를 생략한다.
+- 한 줄짜리 함수는 중괄호를 생략한다.
 
-    👉 const hasCount = (item) => item.count !== undefined; ⭕️
+    👉 const hasCount = (item) => item.count !== undefined;
 
-    👉 const logCount = (item) => { console.log(item); } ⭕️
+    👉 const handleChangeCount = (count) => setCount(count);
 
-    👉 const logCount = (item) => console.log(item); ❌
+- handler를 비롯한 모든 함수들 사이에는 줄바꿈이 있어야 한다.
+
+- `use훅 → 커스텀훅  → 변수 → 함수` 순으로 사용하고, 사이를 한줄씩 띄운다.
+
+- 커스텀 훅에서 한 줄인 애들은 붙여쓰고, 파라미터를 많이 주어야 하는 긴 애들은 위아래 줄바꿈 해야한다.
 
 > SCSS
 > 
