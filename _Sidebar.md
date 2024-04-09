@@ -1,5 +1,10 @@
 # GGF🎮
 
+## 💻 Features By Pages
+
+- [Features by pages : Landing](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-Landing)
+- [Features by pages : List](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-List)
+
 ## 📏 Conventions
 
 - [Code Convention](https://github.com/sprint-team3/GGF/wiki/Code-Convention)
@@ -8,7 +13,9 @@
 - [Issue Convention](https://github.com/sprint-team3/GGF/wiki/Issue-Convention)
 - [PR Convention](https://github.com/sprint-team3/GGF/wiki/PR-Convention)
 
-## 🧑🏼‍🤝‍🧑🏼Weekly Meeting Note
+## 🧑🏼‍🤝‍🧑🏼 Cooperation
+
+## 🗣️ Weekly Meeting Note
 
 - [1st Weekly Meeting Note](https://github.com/sprint-team3/GGF/wiki/1st-Weekly-Meeting-Note)
 - [2nd Weekly Meeting Note](https://github.com/sprint-team3/GGF/wiki/2nd-Weekly-Meeting-Note)
@@ -21,10 +28,5 @@
 - [Week4 KDT Review](https://github.com/sprint-team3/GGF/wiki/Week4-KDT-Review)
 - [Week5 KDT Review](https://github.com/sprint-team3/GGF/wiki/Week5-KDT-Review)
 - [Week6 KDT Review](https://github.com/sprint-team3/GGF/wiki/Week6-KDT-Review)
-
-## 💻 Features By Pages
-
-- [Features by pages : Landing](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-Landing)
-- [Features by pages : List](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-List)
 
 ## 🌐 Tech Blog
