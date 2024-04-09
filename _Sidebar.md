@@ -15,6 +15,9 @@
 
 ## 🧑🏼‍🤝‍🧑🏼 Cooperation
 
+- [Git Branch Strategy](https://github.com/sprint-team3/GGF/wiki/Git-Branch-Strategy)
+- [PR Daily Merge System](https://github.com/sprint-team3/GGF/wiki/PR-Daily-Merge-System)
+
 ## 🗣️ Weekly Meeting Note
 
 - [1st Weekly Meeting Note](https://github.com/sprint-team3/GGF/wiki/1st-Weekly-Meeting-Note)
