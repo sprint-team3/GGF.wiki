@@ -53,4 +53,7 @@
 ### @CheeseB 
 - 안되면 더 시간을 쓰면 된다는 생각보다는(제 얘기입니다..), 주어진 시간 안에 최대한 다 끝낸다는 생각으로 빡집중해서 작업시간을 효율적으로 쓰면 잠자는 시간을 좀더 늘릴수 있지 않을까 싶습니다..!
 
-![image](https://github.com/sprint-team3/GGF/assets/43297823/acc45f70-953c-4d16-aa0a-456af6760d3d)
+---
+
+![image](https://github.com/sprint-team3/GGF/assets/43297823/739c9b19-46f0-40fc-aa76-210c92857335)
+
