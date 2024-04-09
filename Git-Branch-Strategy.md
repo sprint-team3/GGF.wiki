@@ -27,6 +27,6 @@
 4. `[main <- dev]` 배포 시 일반 Merge
 
 ### 충돌 발생 시
-1. `[local dev <- origin dev]` git pull
-2. `[local feat <- local dev]` git rebase
-3. `[local feat <- origin feat]` git push -f
+1. `[dev]` git pull origin dev
+2. `[feat]` git rebase dev
+3. `[feat]` git push -f origin feat
