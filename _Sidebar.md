@@ -1,5 +1,10 @@
 # GGF🎮
 
+## 🚀 Project
+
+- [Implementation Features](https://github.com/sprint-team3/GGF/wiki/Implementation-Features)
+- [Directory Structure](https://github.com/sprint-team3/GGF/wiki/Directory-Structure)
+
 ## 💻 Features By Pages
 
 - [Features by pages : Landing](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-Landing)
@@ -23,7 +28,6 @@
 
 ## 🧑🏼‍🤝‍🧑🏼 Cooperation
 
-- [Implementation Features](https://github.com/sprint-team3/GGF/wiki/Implementation-Features)
 - [Git Branch Strategy](https://github.com/sprint-team3/GGF/wiki/Git-Branch-Strategy)
 - [PR Daily Merge System](https://github.com/sprint-team3/GGF/wiki/PR-Daily-Merge-System)
 
