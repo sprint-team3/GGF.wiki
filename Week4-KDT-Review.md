@@ -60,5 +60,8 @@
 잠자는 시간을 늘리시면 좋을거같습니당
 번아웃 안오려면 컨디션 관리도 중요해요..!
 
-![image](https://github.com/sprint-team3/GGF/assets/43297823/036e3572-8de7-46ea-92de-bd110929acde)
+---
+
+![image](https://github.com/sprint-team3/GGF/assets/43297823/c8ef21f7-1608-4119-81ad-d30e7a915640)
+
 
