@@ -4,13 +4,19 @@
 
 - [Features by pages : Landing](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-Landing)
 - [Features by pages : List](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-List)
-- [Features by pages : create Post](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-create-Post)
+- [Features by pages : Post Detail](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-Post-Detail)
+- [Features by pages : Create Post](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-Create-Post)
 - [Features by pages : Edit Post](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-Edit-Post)
+- [Features by pages : MyPage](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-MyPage)
+- [Features by pages : Account](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-Account)
+- [Features by pages : Signin](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-Signin)
+- [Features by pages : Signup](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-Signup)
 
 ## 📏 Conventions
 
 - [Code Convention](https://github.com/sprint-team3/GGF/wiki/Code-Convention)
 - [Commit Convention](https://github.com/sprint-team3/GGF/wiki/Commit-Convention)
+- [File and Directory Convention](https://github.com/sprint-team3/GGF/wiki/File-and-Directory-Convention)
 - [Git Convention](https://github.com/sprint-team3/GGF/wiki/Git-Convention)
 - [Issue Convention](https://github.com/sprint-team3/GGF/wiki/Issue-Convention)
 - [PR Convention](https://github.com/sprint-team3/GGF/wiki/PR-Convention)
