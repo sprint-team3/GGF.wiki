@@ -15,3 +15,10 @@ https://github.com/sprint-team3/GGF/assets/92169354/1e24418c-30c3-4a01-9ed1-9cf5
 https://github.com/sprint-team3/GGF/assets/92169354/e2a225c5-296d-4046-839b-5a394a648fc4
 
 이미지 슬라이드 효과가 적용되어 있으며, 이미지 클릭시 해당 클랜모집글 상세보기로 이동합니다.
+
+### 챗봇
+
+https://github.com/sprint-team3/GGF/assets/92169354/9ae33daf-b222-47c4-b0f0-399aad34aeb8
+
+
+OpenAI의 ChatGPT를 사용해 챗봇 기능을 구현했습니다.
