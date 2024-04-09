@@ -66,42 +66,60 @@ ex) 메서드 XXX의 이름을 더 잘 짓고 싶은데 혹시 좋은 명칭이 
 > PR 템플릿 사용 예시
 > 
 
-> 제목 - feat: Nav 컴포넌트 구현
+> 제목 - Feat[#86]: 모집 예약 일정 UI 구현 및 예약 기능 구현
 >
 
 ```markdown
 ## 관련 문서
-- issue: #18
+- issue: #86
+- close #86
 
 ## 유형
--[ x ] UI 구현
--[ x ] 기능 구현
+-[x] UI 구현
+-[x] 기능 구현
 -[ ] 리팩토링
 -[ ] 버그 해결
 -[ ] 문서 업데이트
 -[ ] 기타( )
 
 ## 작업 내용
-- [UI] Nav 컴포넌트의 하위 컴포넌트 LogoutButton, HomeButton 생성
-- [UI] 태블릿, 모바일 반응형 구현
-- [기능] 대시보드 리스트 데이터 연결
+- [기능 구현] 모집 상세페이지의 예약 기능을 구현했습니다.
+- [UI 구현] 예약 캘린더 구현했습니다.
 
 ## 설명
-### 기능
-- Nav 컴포넌트에서 대시보드 리스트 get하여 대시보드 목록을 보여줍니다.
-- 각 대시보드 썸네일을 클릭하면 해당 대시보드 페이지로 넘어갑니다.
+### 📌 기능
+- 예약 기능을 구현했습니다.
+- 현재 설정된 연도와 월을 기준으로 API를 사용하여 예약 가능한 날짜를 조회합니다.
+- 현재 날짜를 기준으로 과거 월의 선택은 제한됩니다.
+- 최대 30일까지 예약이 가능하며, 이후 월 이동은 지원하지 않습니다.
 
-### UI
-- PC, 태블릿, 모바일 반응형 디자인 구현하였습니다.
-- 모바일에서는 Nav가 헤더 밑으로 이동합니다.
+### 📌 UI
+- 예약 가능 현황판 UI 구현
+- 더 이상 예약 가능하지 않을 때에 대한 안내 UI 구현
+- 반응형 (PC: Panel / Tablet, Mobile: Page)
 
-## 스크린샷 
+### 📌 Props
+- ReservationPanel
+  👉 [activityId] 상세페이지의 id를 prop으로 받습니다.
+
+- ConfirmScheduleButton
+  👉 [isPanelOpen] 예약하기 패널의 열고 닫힘 여부를 prop으로 받습니다.
+
+### 📌 사용하기
+  <ReservationPanel isLoggedIn activityId={activityId} maxCount={maxCount} onClick={handlePanelToggleClick} />
+  <ConfirmScheduleButton isPanelOpen={isReservationPanelOpen} onClick={handlePanelToggleClick} />
+
+## 스크린샷
+
 <!-- Responsive viewer 사용하여 PC, Tablet, Mobile 사이즈를 한 장으로 캡쳐해주세요 -->
+### 🎥 모션 영상
+
+### 📸 디바이스별 스크린샷
 
 ## 리뷰 요구사항
 <!-- 리뷰어가 특별히 봐주었으면 하는 부분이 있다면 작성해주세요
 ex) 메서드 XXX의 이름을 더 잘 짓고 싶은데 혹시 좋은 명칭이 있을까요?
 -->
-- tanstack query로 대시보드 리스트 get 한 부분에서, 더 개선할 부분이 있을 지 봐주시면 감사하겠습니다.
+- tanstack query로 예약 가능 리스트 get 한 부분에서, 더 개선할 부분이 있을 지 봐주시면 감사하겠습니다.
 
 ```
