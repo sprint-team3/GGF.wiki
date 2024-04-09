@@ -21,6 +21,9 @@
 ### Convention 논의
 - Code Convention
 - PR Convention
+- Git Convention
+- Issue Convention
+- Commit Convention
 ### Flow Chart 작성
 ### 프로젝트 생성 및 위키 세팅
 
