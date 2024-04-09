@@ -24,7 +24,11 @@
 
 - [1st Weekly Meeting Note](https://github.com/sprint-team3/GGF/wiki/1st-Weekly-Meeting-Note)
 - [2nd Weekly Meeting Note](https://github.com/sprint-team3/GGF/wiki/2nd-Weekly-Meeting-Note)
-
+- [3rd Weekly Meeting Note](https://github.com/sprint-team3/GGF/wiki/3rd-Weekly-Meeting-Note)
+- [4th Weekly Meeting Note](https://github.com/sprint-team3/GGF/wiki/4th-Weekly-Meeting-Note)
+- [5th Weekly Meeting Note](https://github.com/sprint-team3/GGF/wiki/5th-Weekly-Meeting-Note)
+- [6th Weekly Meeting Note](https://github.com/sprint-team3/GGF/wiki/6th-Weekly-Meeting-Note)
+- [7th Weekly Meeting Note](https://github.com/sprint-team3/GGF/wiki/7th-Weekly-Meeting-Note)
 ## 📝 Weekly KDT Review
 
 - [Week1 KDT Review](https://github.com/sprint-team3/GGF/wiki/Week1-KDT-Review)
