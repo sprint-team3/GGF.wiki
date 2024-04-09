@@ -4,6 +4,8 @@
 
 - [Features by pages : Landing](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-Landing)
 - [Features by pages : List](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-List)
+- [Features by pages : create Post](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-create-Post)
+- [Features by pages : Edit Post](https://github.com/sprint-team3/GGF/wiki/Features-by-pages-:-Edit-Post)
 
 ## 📏 Conventions
 
