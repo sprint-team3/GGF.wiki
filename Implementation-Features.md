@@ -66,9 +66,10 @@
 # 👩‍💻Woorim(grapefruit13)
 > 기능 구현
 >
+- Auth
 - 회원가입
 - 로그인
-- 프로필 수정
+- 계정 수정
 - 카카오맵
 - 알림 조회 / 삭제
 
@@ -88,5 +89,5 @@
 - Landing: Match your team
 - Signin: 로그인
 - Signup: 회원가입
-- Account: 프로필 수정
+- Account: 계정 관리
 - Post Detail: 모집 상세보기
