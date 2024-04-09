@@ -60,4 +60,7 @@
 1. 하나의 주제에 대해서 얘기할때 30분 정도로 타이머 맞춰놓고 시간 넘기면 끊기
 2. 기능이 헷갈리지 않도록 기존 시안이랑 api 꼼꼼히 확인해오기
 
-![image](https://github.com/sprint-team3/GGF/assets/43297823/a9b7054c-9f1c-46fb-aa0e-d24774dd28ca)
+---
+
+![image](https://github.com/sprint-team3/GGF/assets/43297823/84bc3038-f188-4c01-a291-5a1f90249ce6)
+
