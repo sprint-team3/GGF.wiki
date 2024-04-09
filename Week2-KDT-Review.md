@@ -57,4 +57,7 @@
 1. 다음주부터는 드디어 개발을 할수 있겠군요..! 컨벤션 잘 확인해 가면서 리뷰도 많이 하고 재밌게 개발해 봅시당
 2. 어려운 부분은 다같이 보고, 안되면 멘토님의 도움도 받아봐용
 
-![image](https://github.com/sprint-team3/GGF/assets/43297823/ad9371cf-7dbe-4d67-a9fd-8b77c66657d2)
+---
+
+![image](https://github.com/sprint-team3/GGF/assets/43297823/d26e245d-5be4-4ee8-9f52-aadf8898d751)
+
