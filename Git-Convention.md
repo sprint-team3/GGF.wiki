@@ -15,6 +15,12 @@
     $ git branch -d feat/login/heesoo
     ```
 
+> conflict 해결
+>
+- 리모트에서 컨플릭트를 해결하지 않습니다.
+- 머지 커밋을 생성하지 않습니다.
+- feature 브랜치에서 리베이스를 받은 후, 커밋을 --force하여 리모트 브랜치로 push합니다.
+
 > git 규칙
 >
 
