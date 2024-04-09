@@ -2,8 +2,9 @@
 
 ## 🚀 Project
 
-- [Implementation Features](https://github.com/sprint-team3/GGF/wiki/Implementation-Features)
+- [Tech Stack](https://github.com/sprint-team3/GGF/wiki/Tech-Stack)
 - [Directory Structure](https://github.com/sprint-team3/GGF/wiki/Directory-Structure)
+- [Implementation Features](https://github.com/sprint-team3/GGF/wiki/Implementation-Features)
 
 ## 💻 Features By Pages
 
