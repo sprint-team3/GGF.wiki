@@ -1,30 +1,29 @@
 > html
 >
-모든 html 태그는 시맨틱하게 작성한다.
+- 모든 html 태그는 시맨틱하게 작성한다.
 
 > url 규칙
 > 
 
-단어 띄어쓰기는 하이픈으로 대체한다.
+- 단어 띄어쓰기는 하이픈으로 대체한다.
 
-👉 `/leagueoflegends` ❌ / `/league-of-legends` ⭕️
+   👉 `/leagueoflegends` ❌ / `/league-of-legends` ⭕️
 
 
-> <Image> vs <img>
+> `<Image>` vs `<img>`
 > 
 
-svg는 <img>를 사용하고, png는 <Image>를 사용한다.
+- svg는 `<img>`태그를 사용하고, png는 `<Image>` 태그를 사용한다.
 
 > 밀리세컨드 시간 값 쓸 때의 순서
 > 
 
-밀리세컨드 * 초 * 분 순으로 적는다.
+- 밀리세컨드 * 초 * 분 순으로 적는다.
 
- 👉 25분을 밀리세컨드로 나타낸다면, `25 * 60 * 1000` ❌ / `1000 * 60 * 25`⭕️
+   👉 25분을 밀리세컨드로 나타낸다면, `25 * 60 * 1000` ❌ / `1000 * 60 * 25` ⭕️
 
 > import 구문
 > 
-- 최상단에서 ‘next’, ‘react’, 라이브러리(lib), 컴포넌트(components), 스토어(stores), hooks, 변수(constants), css(styles) 등 묶음으로 나누어 선언한다.
 - 같은 폴더 내에 있는 scss 파일을 제외하고는, 절대경로를 사용한다.
 
 > 함수명, 변수명
@@ -44,6 +43,8 @@ svg는 <img>를 사용하고, png는 <Image>를 사용한다.
     👉 pw ❌ / password ⭕️
     
     👉 error-msg ❌ / error-message ⭕️
+
+    👉 idx ❌ / index ⭕️
     
 - 훅, 함수, 변수를 명확하게 구분할 수 있는 이름으로 작성한다.
     
@@ -53,7 +54,7 @@ svg는 <img>를 사용하고, png는 <Image>를 사용한다.
     
     👉 변수: `folderData`, `filteredCardList` 
     
-    핸들러 (event) , 에러 (error)
+    👉 핸들러 (event) , 에러 (error)
     
 - 매직넘버 사용을 최소화한다. (constants 폴더 안에 변수로 지정해서 사용 / z-index 등)
 - console.log(), 의미없는 주석은 삭제한다.
@@ -76,18 +77,25 @@ svg는 <img>를 사용하고, png는 <Image>를 사용한다.
 > SCSS
 > 
 - @include로 변수 쓸 때 싱글쿼트를 사용하지 않는다.
+
+    👉 &.btn-sm { @include text-style(14, $gray70, normal) } ⭕️
+
+    👉 &.btn-sm { @include text-style(14, $gray70, 'normal') } ❌
+
 - SCSS 파일은 대문자로 시작한다.
+- rem 단위로 작성한다. (blur, break point 제외)
 - 아래 명령어 git에서 실행하면 파일 이름 대문자/소문자 변경도 stage에 반영된다.
 
 ```jsx
 git config core.ignorecase false
 ```
 
-- classname은 classnames 라이브러리 문법으로 작성한다.
-- rem 단위로 작성한다. (transition, blur, break point 제외)
-
 > SCSS property 순서
 > 
 1. @extend
 2. @include
 3. 이외에는 `stylelint-config-clean-order`의 정렬 순서를 따른다.
+
+> classname
+>
+- classname은 classnames 라이브러리 문법으로 작성한다.
