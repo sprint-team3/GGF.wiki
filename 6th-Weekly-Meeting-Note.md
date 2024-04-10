@@ -7,7 +7,7 @@
 - 회원가입 페이지 : pages > signup > index.tsx
 - 리스트 페이지 : pages > [game] > index.tsx
 - 등록 페이지 : pages > [game] > create > index.tsx
-- 수정 페이지 : pages > [game] > edit > [activityId] > index.tsx
+- 수정 페이지 : pages > [game] > edit > [postId] > index.tsx
 - 상세 페이지 : pages > [game] > [postId] > index.tsx
 ## 📄 리팩토링 진행
 ## 📄 랜딩 페이지 작업
